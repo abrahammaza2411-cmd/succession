@@ -2,7 +2,7 @@ package edu.unl.cc.succession.business;
 
 /**
  * Forma en que se detiene una serie.
- * @author INTEGRANTE_1, INTEGRANTE_2, INTEGRANTE_3, INTEGRANTE_4
+ * @author Abraham Maza
  */
 public enum Bound {
     /** Suma los términos cuya base no supera N. */

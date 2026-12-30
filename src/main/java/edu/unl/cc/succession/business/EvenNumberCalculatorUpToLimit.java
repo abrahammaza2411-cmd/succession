@@ -6,7 +6,7 @@ import java.math.BigInteger;
  * Serie 1: números pares hasta el límite N.
  * S = 2 + 4 + 6 + 8 + ... N
  * @author wduck (Wilman Chamba Z.)
- * @author INTEGRANTE_1, INTEGRANTE_2, INTEGRANTE_3, INTEGRANTE_4
+ * @author Abraham Maza
  */
 public class EvenNumberCalculatorUpToLimit extends AbstractSeries<BigInteger> {
 

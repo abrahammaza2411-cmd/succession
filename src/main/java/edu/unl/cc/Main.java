@@ -9,7 +9,7 @@ import java.util.List;
 
 /**
  * Prueba las series con valores fijos.
- * @author INTEGRANTE_1, INTEGRANTE_2, INTEGRANTE_3, INTEGRANTE_4
+ * @author Abraham Maza
  */
 public class Main {
     public static void main(String[] args) {

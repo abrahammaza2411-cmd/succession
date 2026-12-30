@@ -5,7 +5,7 @@ import java.math.BigInteger;
 /**
  * Serie 2: primos al cubo hasta el límite N.
  * S = 1^3 + 3^3 + 5^3 + 7^3 + ... + N^3
- * @author INTEGRANTE_1, INTEGRANTE_2, INTEGRANTE_3, INTEGRANTE_4
+ * @author Abraham Maza
  */
 public class PrimeCubeCalculatorUpToLimit extends AbstractPrimeSeries<BigInteger> {
 

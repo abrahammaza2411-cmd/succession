@@ -5,7 +5,7 @@ import java.math.BigInteger;
 /**
  * Serie 3: primos al cubo hasta N términos.
  * S = 1^3 + 3^3 + 5^3 + 7^3 + ...
- * @author INTEGRANTE_1
+ * @author Abraham Maza
  */
 public class PrimeCubeCalculatorWithTerms extends AbstractPrimeSeries<BigInteger> {
 

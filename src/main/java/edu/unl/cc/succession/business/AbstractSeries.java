@@ -11,12 +11,12 @@ import java.util.function.BinaryOperator;
  * cómo es su término y cuál es el siguiente.
  *
  * @param <U> tipo del resultado
- * @author INTEGRANTE_1, INTEGRANTE_2, INTEGRANTE_3, INTEGRANTE_4
+ * @author Abraham Maza
  */
 public abstract class AbstractSeries<U extends Number> implements Series<U> {
 
     /** Tope de N para que los resultados sigan siendo manejables. */
-    public static final int MAX_PARAMETER = 500;
+    private static final int MAX_PARAMETER = 500;
 
     private final int firstTerm;
     private final int parameter;

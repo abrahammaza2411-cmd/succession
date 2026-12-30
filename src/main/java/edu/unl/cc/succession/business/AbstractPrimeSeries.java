@@ -7,7 +7,7 @@ import java.util.function.BinaryOperator;
  * (las series 2 a 9 no incluyen el 2).
  *
  * @param <U> tipo del resultado
- * @author INTEGRANTE_1, INTEGRANTE_2, INTEGRANTE_3, INTEGRANTE_4
+ * @author Abraham Maza
  */
 public abstract class AbstractPrimeSeries<U extends Number> extends AbstractSeries<U> {
 
@@ -20,6 +20,11 @@ public abstract class AbstractPrimeSeries<U extends Number> extends AbstractSeri
 
     @Override
     public Integer nextTerm(Integer current) {
+        return nextBase(current);
+    }
+
+    /** Siguiente base de la sucesión 1, 3, 5, 7, 11... */
+    static int nextBase(int current) {
         return current < FIRST_ODD_PRIME
                 ? FIRST_ODD_PRIME
                 : Math.toIntExact(PrimeNumberUtility.siguientePrimo(current));
